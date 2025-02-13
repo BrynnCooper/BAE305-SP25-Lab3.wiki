@@ -1,7 +1,7 @@
 # BAE305-SP25-Lab1
-Elizabeth’s and Brynns Lab 1 Report
-# Laboratory Report for Lab 1 of BAE305 Spring 2024
-# Lab 1 – Well-Equipped
+Elizabeth’s and Brynns Lab 3 Report
+# Laboratory Report for Lab 3 of BAE305 Spring 2024
+# Lab 3 - Let's Switch: Transistors as Switches
 * By: Elizabeth Frericks and Brynn Cooper
 
 # Summary
@@ -9,27 +9,11 @@ Lab goal; summary of work performed; summary of outcome
 The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+Digital Multimeter, DC Power Supply, 2.2&Omega;, 270&Omega;, and 1k&Omega; resistors, an LED, a sliding switch, an electric motor, A NTE 125 diode, a 1k&Omega; trimmer potentiometer, and a TIP31C transistor. 
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
-
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg)
-
-Or perhaps a nicer smaller, centered image like this (using html):
-
-<p align="center">
-  <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
-
+**Part 1: LED Driving Circuits**
+1. First, we built the circuit below by connecting each element in series on our breadboard. 
 
 # Test Equipment
 1. Fluke 87 V DMM
