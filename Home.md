@@ -19,9 +19,11 @@ Digital Multimeter, DC Power Supply, 2.2&Omega;, 270&Omega;, and 1k&Omega; resis
 
 2. Next, we built the circuit shown below. This circuit contained 2 resistors, 1 switch, 1 transistor, and 1 LED. Both R1 and the switch were connected to the power source, so we had two wires connecting these elements to the positive terminal of our breadboard. 
 
-3. Finally, 
-
 ![image](https://github.com/user-attachments/assets/b06bced3-692f-4a22-8dbb-cdb758c3db41)
+
+3. Next, we assembled the circuit shown below. This circuit involved connecting 3 resistors, an LED, a transistor, and a potentiometer in series. R1 and R3 were both supposed to be supplied with 5V, so we used two wires to connect these to the positive terminal of our breadboard. Also, both R3 and the transistor were connected to ground, so we used two wires to connect both of these elements to the negative terminal of the breadboard. 
+
+
 
 
 # Test Equipment
