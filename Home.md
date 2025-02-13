@@ -49,9 +49,17 @@ Digital Multimeter, DC Power Supply, 2.2&Omega;, 270&Omega;, and 1k&Omega; resis
 
 
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
 
-**Measurements in a Circuit with an LED directly connected to a switch.**
+**Part 1: LED Driving Circuits**
+
+**Table 1: Real Values of Resistors**
+|Resistor (nominal value) (&Omega;)|Actual Value (&Omega;)|
+|----------|----------|
+|270|269.5|
+|1k|985|
+|2.2|2.3|
+
+**Table 2: Measurements in a Circuit with an LED directly connected to a switch.**
 |Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
 |T2|2.1V|5.006V|
@@ -61,11 +69,37 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |LED1|2.051V|0.09V|
 |S1|0.002V|3.5V|
 | |Current Through (Switch On)|Current Through (Switch Off)
-|LED1|10.79mA|0|
-   
-2. The results obtained for step 1.2 of this lab are shown in the table below.
+|LED1|10.79mA|0mA|
 
-**Capacitor Values Table**
+**Table 3: Measurements in a Circuit with an LED connected through a Transistor.**
+|Test Point|Voltage (Switch On)|Voltage (Switch Off)|
+|----------|----------|----------|
+|T1|4.99V|5.003V|
+|T2|2.053V|4.996V|
+|T3(VCE)|0V|3.54V|
+|T5(VBE|0.69V|0v|
+T6|4.992V|0.009V|
+|Component|Voltage Across(Switch On)|Voltage Across(Switch Off)|
+|R1|2.928V|0V|
+|LED1|2.051V|0.284V|
+|R2|4.308V|0V|
+|S1|0V|4.544V|
+||Current Through (Switch On)|Current Through (Switch Off)
+|LED1|10.82mA|0mA|
+|R2(Ib)|0.02mA|0mA|
+
+**Table 4: Controlling LED Current Using a Transistor**
+|Test Point|Voltage (Dim LED: 0V)|Voltage (Midpoint1: 2.02V)|Voltage(Midpoint 2: 3.02V|Voltage (Bright Led: 5V)|
+|----------|----------|----------|----------|----------|
+|T2|5V|2.063V|2.057V|2.055V|
+|T3(VCE)|3.514V|V|
+|Component|Voltage Across(Switch On)|Voltage Across(Switch Off)|
+|R1|2.92V|0V|
+|LED1|2.051V|0.09V|
+|S1|0.002V|3.5V|
+| |Current Through (Switch On)|Current Through (Switch Off)
+|LED1|10.79mA|0mA|
+
 |Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
 |----------|----------|----------|
 |1|1.05|Yes|
