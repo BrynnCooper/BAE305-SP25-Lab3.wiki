@@ -23,53 +23,45 @@ Digital Multimeter, DC Power Supply, 2.2&Omega;, 270&Omega;, and 1k&Omega; resis
 
 3. Next, we assembled the circuit shown below. This circuit involved connecting 3 resistors, an LED, a transistor, and a potentiometer in series. R1 and R3 were both supposed to be supplied with 5V, so we used two wires to connect these to the positive terminal of our breadboard. Also, both R3 and the transistor were connected to ground, so we used two wires to connect both of these elements to the negative terminal of the breadboard. 
 
+![image](https://github.com/user-attachments/assets/b569c7c2-97a4-4acb-94e8-ead93371585d)
 
+**Part 2: Motor Drive Circuit**
 
+1. The next part of our lab involved adding a motor to the circuit in place of the LED. We assembled the circuit below, which replaced the LED in the circuit above with a motor and diode connected in parallel. 
+
+![image](https://github.com/user-attachments/assets/386ee8af-7f5d-44db-908f-144e00891a13)
 
 # Test Equipment
 1. Fluke 87 V DMM
-2. Oscilloscope Tektronix TS2012
-3. Function Generator
-4. Power Supply
+2. Power Supply
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
 
-If your lab requires code then this sections should be the one that describes the code. Like this:
-```c++
-void recvWithEndMarker() {
-    static byte ndx = 0;
-    char endMarker = '\n';
-    char rc;
-    
-    while (mySerial.available() > 0 && newData == false) {
-        rc = mySerial.read();
+**Part 1 - LED Circuits**
 
-        if (rc != endMarker) {
-            receivedChars[ndx] = rc;
-            ndx++;
-            if (ndx >= numChars) {
-                ndx = numChars - 1;
-            }
-        }
-        else {
-            receivedChars[ndx] = '\0'; // terminate the string
-            ndx = 0;
-            newData = true;
-        }
-    }
-}
-```
+1. First, we measured our resistor values that we used for Circuit 1 by connecting each lead of the DMM to either terminal of the resistors. 
+
+2. Next, we measured the voltages at each of the test points and through each element of circuit one. To measure the voltage at each test point, we connected the negative wire of the DMM to ground and the positive terminal of the DMM after the element that the test point was after in the circuit. For example, we tested T2 (shown in the circuit below) by connecting the positive wire of the DMM to the terminal of R1 furthest from the voltage source. 
+
+![image](https://github.com/user-attachments/assets/b6118028-0fe5-4b32-bf4a-195b6898c684)
+
+
+
+
 # Test Results
 The results obtained for step 1.1 of this lab are shown in the table below.
 
-**Resistor Values Table**
-|Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
+**Measurements in a Circuit with an LED directly connected to a switch.**
+|Test Point|Voltage (Switch On)|Voltage (Switch Off)|
 |----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
+|T2|2.1V|5.006V|
+|T3|0.012V|3.518V|
+|Component|Voltage Across(Switch On)|Voltage Across(Switch Off)|
+|R1|2.92V|0V|
+|LED1|2.051V|0.09V|
+|S1|0.002V|3.5V|
+| |Current Through (Switch On)|Current Through (Switch Off)
+|LED1|10.79mA|0|
    
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
@@ -79,7 +71,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 |1|1.05|Yes|
 |0.0002|0.032|No|
 
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
