@@ -13,7 +13,16 @@ Digital Multimeter, DC Power Supply, 2.2&Omega;, 270&Omega;, and 1k&Omega; resis
 
 # Assembly Procedures
 **Part 1: LED Driving Circuits**
-1. First, we built the circuit below by connecting each element in series on our breadboard. 
+1. First, we built the circuit below by connecting each element in series on our breadboard. We manipulated the circuit by turning the switch on and off to measure the voltage and current at different points. 
+
+![image](https://github.com/user-attachments/assets/7727fa4e-62b6-439c-bd68-e6e59506244d)
+
+2. Next, we built the circuit shown below. This circuit contained 2 resistors, 1 switch, 1 transistor, and 1 LED. Both R1 and the switch were connected to the power source, so we had two wires connecting these elements to the positive terminal of our breadboard. 
+
+3. Finally, 
+
+![image](https://github.com/user-attachments/assets/b06bced3-692f-4a22-8dbb-cdb758c3db41)
+
 
 # Test Equipment
 1. Fluke 87 V DMM
