@@ -89,21 +89,38 @@ T6|4.992V|0.009V|
 |R2(Ib)|0.02mA|0mA|
 
 **Table 4: Controlling LED Current Using a Transistor**
-|Test Point|Voltage (Dim LED: 0V)|Voltage (Midpoint1: 2.02V)|Voltage(Midpoint 2: 3.02V|Voltage (Bright Led: 5V)|
+|Test Point|Voltage (V) (Dim LED: 0V)|Voltage (V) (Midpoint1: 2.02V)|Voltage (V) (Midpoint 2: 3.02V|Voltage (V) (Bright Led: 5V)|
 |----------|----------|----------|----------|----------|
-|T2|5V|2.063V|2.057V|2.055V|
-|T3(VCE)|3.514V|V|
-|Component|Voltage Across(Switch On)|Voltage Across(Switch Off)|
-|R1|2.92V|0V|
-|LED1|2.051V|0.09V|
-|S1|0.002V|3.5V|
-| |Current Through (Switch On)|Current Through (Switch Off)
-|LED1|10.79mA|0mA|
+|T2|5V|2.063|2.057|2.055|
+|T3(VCE)|3.514|0.016|0.01|0.007|
+|T5(VBE)|0|0.647|0.666|0.689|
+|T6|0|2.022|3.016|4.997|
+|Component|Voltage Across(Dim LED)|Voltage Across(Midpoint 1)|Voltage Across(Midpoint 2)|Voltage Across(Bright LED)|
+|R1|0|2.92|2.922|2.93|
+|LED1|0.12|2.048|2.04|2.048|
+|R2|0|1.37|2.35|4.307|
+| |Current Through (Dim LED)|Current Through (Midpoint 1)|Current Through (Midpoint 2)||Current Through (Bright LED)|
+|LED1 (Ic)|0A|10.62mA|10.80mA||10.82mA|
+|R2(Ib)|0mA|1.39mA|2.36mA|4.36mA|
+|Gain(Ic/Ib)0A|7.64mA|4.576mA|2.48mA|
 
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
-|----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+**Part 2 - Motor Driving Circuit**
+
+**Table 5: Controlling Motor Current and Speed using a Transistor**
+|Test Point|Voltage (Slow Motor: 0.83V)|Voltage (Midpoint 1: 2.55V)|Voltage (Midpoint 2: 3.35V)|Voltage (Fast Motor: 4.977V)|
+| -- | -- | -- | -- | -- |
+|T2 | 4.754 | 4.654 | 4.672 | 4.662|
+|T3 (VCE) | 2.747 | 0.057 | 0.045 | 0.038|
+|T5 (VBE) | 0.641 | 0.694 | 0.699 | 0.706|
+|T6 | 0.830 | 2.554 | 3.352 | 4.985|
+|Component | Voltage Across (Slow   Motor) | Voltage Across   (Midpoint 1) | Voltage Across   (Midpoint 2) | Voltage Across (Fast   Motor)|
+|R1 | 0.139 | 0.176 | 0.184 | 0.181|
+|M1 | 1.991 | 4.681 | 4.640 | 4.599|
+|R2 | 0.191 | 1.858 | 2.663 | 4.259|
+  | Current Through (Slow   Motor) | Current Through   (Midpoint 1) | Current Through   (Midpoint 2) | Current Through (Fast   Motor)|
+|M1 (IC) | 63.7 mA | 77.5 | 76.5 | 82.9|
+|R2 (IB) | 0.19 mA | 1.90 | 2.69 | 4.34|
+|Gain (IC/ IB) | 335.26 | 40.79 | 28.44 | 19.1|
 
 
 
