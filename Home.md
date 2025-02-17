@@ -125,9 +125,25 @@ T6|4.992V|0.009V|
 
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+**Part 1 - LED Driving Circuits**
+Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
+
+Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
+
+We measured our Vce to be 0V when the switch was on, which is much smaller than 1.2V. We think that we are operating this transistor in the saturated region because we got a very small value for Vce in circuit 2. 
+
+
+**Part 2 - Motor Driving Circuit**
+Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
+
+The voltage drop across the transistor in Table 5 is 0.038 and the voltage drop is 0.007 in Table 4 with the LED. 
+
+Discussion Question 2: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+The current going through the motor in the Fast Setting of Table 5 is 82.9 mA. The current going through the LED circuit in the bright setting is 10.82 mA. 
+
+Because the switch could only barely meet the current requirements of the LED, it could not support the motor directly because the motor had a much larger current, so the transistor switch would be required. 
+
 
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
 
