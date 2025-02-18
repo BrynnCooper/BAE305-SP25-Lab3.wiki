@@ -1,15 +1,22 @@
-# BAE305-SP25-Lab1
-Elizabeth’s and Brynns Lab 3 Report
+# BAE305-SP25-Lab3
+Elizabeth’s and Brynn's Lab 3 Report
 # Laboratory Report for Lab 3 of BAE305 Spring 2024
 # Lab 3 - Let's Switch: Transistors as Switches
 * By: Elizabeth Frericks and Brynn Cooper
+* Date Submitted: 2/17/2025
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+
+The goal of this lab is to learn how to use transistors and diodes in circuits. We measured current and voltage in 4 main ways: an LED directly connected to a switch, an LED connected through a transistor, controlling an LED using a transistor, and controlling a motor using a transistor. Finally, we created a repository in Git Hub to store the lab report. This report is stored in this repository as a wiki.
 
 # Materials
-Digital Multimeter, DC Power Supply, 2.2&Omega;, 270&Omega;, and 1k&Omega; resistors, an LED, a sliding switch, an electric motor, A NTE 125 diode, a 1k&Omega; trimmer potentiometer, and a TIP31C transistor. 
+* 3 Resistors: 2.2&Omega;, 270&Omega;, and 1k&Omega;
+* 1 LED
+* sliding switch
+* electric motor
+* NTE 125 diode
+* 1k&Omega; trimmer potentiometer
+* TIP31C transistor
 
 # Assembly Procedures
 **Part 1: LED Driving Circuits**
@@ -39,14 +46,13 @@ Digital Multimeter, DC Power Supply, 2.2&Omega;, 270&Omega;, and 1k&Omega; resis
 
 **Part 1 - LED Circuits**
 
-1. First, we measured our resistor values that we used for Circuit 1 by connecting each lead of the DMM to either terminal of the resistors. 
+1. First, in Circuit 1 we measured the resistor values that we used by connecting each lead of the DMM to either terminal of the resistors. 
 
 2. Next, we measured the voltages at each of the test points and through each element of circuit one. To measure the voltage at each test point, we connected the negative wire of the DMM to ground and the positive terminal of the DMM after the element that the test point was after in the circuit. For example, we tested T2 (shown in the circuit below) by connecting the positive wire of the DMM to the terminal of R1 furthest from the voltage source. 
 
 ![image](https://github.com/user-attachments/assets/b6118028-0fe5-4b32-bf4a-195b6898c684)
 
-
-
+3. In circuit 2, 
 
 # Test Results
 
@@ -140,6 +146,7 @@ Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1)
 The voltage drop across the transistor in Table 5 is 0.038 and the voltage drop is 0.007 in Table 4 with the LED. 
 
 Discussion Question 2: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+
 The current going through the motor in the Fast Setting of Table 5 is 82.9 mA. The current going through the LED circuit in the bright setting is 10.82 mA. 
 
 Because the switch could only barely meet the current requirements of the LED, it could not support the motor directly because the motor had a much larger current, so the transistor switch would be required. 
