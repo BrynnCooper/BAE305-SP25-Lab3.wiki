@@ -120,6 +120,12 @@ T6|4.992V|0.009V|
 |R2(Ib)|0mA|1.39mA|2.36mA|4.36mA|
 |Gain(Ic/Ib)0A|7.64mA|4.576mA|2.48mA|
 
+![image](https://github.com/user-attachments/assets/b2c69e4d-757c-47e5-8012-6fcae64f3619)
+Graph 1: Controlling LED using a transistor VOltage Vs Ib and Ic. 
+
+![image](https://github.com/user-attachments/assets/e46a5a86-f6d2-4180-b6d4-5407ca1f64e2)
+Graph 2: Controlling LED using a transistor Voltage vs. Gain. 
+
 **Part 2 - Motor Driving Circuit**
 
 **Table 5: Controlling Motor Current and Speed using a Transistor**
