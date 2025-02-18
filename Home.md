@@ -52,7 +52,17 @@ The goal of this lab is to learn how to use transistors and diodes in circuits. 
 
 ![image](https://github.com/user-attachments/assets/b6118028-0fe5-4b32-bf4a-195b6898c684)
 
-3. In circuit 2, 
+3. Next, to measure each component of the circuit, we put the black and red wire of the DMM on either side of the wanted component. For example, to measure the LED, we put the black wire on the left side of the LED and the red wire on the right side of the LED.
+
+4. To measure the current of the LED we turned the DMM to the Ohm setting and pressed the yellow button in the top left corner to switch it to measuring Farads. We then disjointed the circuit in the wanted testing point to make the DMM in series with the components on either side. We made sure to test each component or test point with the voltage switch on and the voltage switch off.
+
+5. In circuit 2, we added a transistor and measured both the voltage and current of each testing point/ component, following the rules outlined in steps 2-4.
+
+6. In circuit 3, we removed the switch and added the potentiometer. We then measured both the voltage and current of each testing point/ component, following the rules outlined in steps 2-4. At each testing point, we measured when the LED was at 0 V, 2.02 V, 3.02 V, and 5 V.
+
+**Part 2 - Motor Driving Circuit**
+
+7. In circuit 4, we added a motor and changed the value of R1 from 270&Omega; to 2.2&Omega; and measured both the voltage and current of each testing point/ component, following the rules outlined in steps 2-4. At every testing point, we measured when the motor was at 0.83 V, 2.55 V, 3.35 V, and 4.977 V.
 
 # Test Results
 
@@ -135,30 +145,27 @@ T6|4.992V|0.009V|
 **Part 1 - LED Driving Circuits**
 Discussion Question 1: How does the current through the LED compare between circuits 1 and 2?
 
+The current through the LED in Circuit 1 is 10.79 mA and 10.82 mA in Circuit 2. These are approximately the same and could be slightly off due to random error.
+
 Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. How does your measured VCE compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
 
-We measured our Vce to be 0V when the switch was on, which is much smaller than 1.2V. We think that we are operating this transistor in the saturated region because we got a very small value for Vce in circuit 2. 
+We measured our VCE to be 0V when the switch was on, which is much smaller than 1.2V. We are operating this transistor in the saturated region because we got a very small value for VCE in circuit 2.
 
 
 **Part 2 - Motor Driving Circuit**
 Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when the motor is in the Fast setting? How does this compare with the circuit that drove the LED?
 
-The voltage drop across the transistor in Table 5 is 0.038 and the voltage drop is 0.007 in Table 4 with the LED. 
+
+The voltage drop VCE across the transistor in Table 5 is 0.038 V for the fast motor setting. The voltage drop is 0.007 V in Table 4 with the LED in the brightest setting. These values are fairly similar, with the motor voltage drop being slightly higher.
 
 Discussion Question 2: How much current is going through the motor in the Fast setting? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
 
-The current going through the motor in the Fast Setting of Table 5 is 82.9 mA. The current going through the LED circuit in the bright setting is 10.82 mA. 
+The current going through the motor in the Fast Setting of Table 5 is 82.9 mA. The current going through the LED circuit in the bright setting is 10.82 mA. If the switch could just barely meet the current requirements of the LED, it still could not support the motor directly, as the motor requires a lot more current. A transistor switch would be required to handle the higher current demands.
 
-Because the switch could only barely meet the current requirements of the LED, it could not support the motor directly because the motor had a much larger current, so the transistor switch would be required. 
+One design decision that had an impact on the results was the resistance amount within the circuit affecting the current of the circuit. A lower resistance value resulted in a higher base current, which makes sense due to Ohm's law. In these circuits, a high current was required to work the motor, but not needed as much for the LED so higher resistance could be used. An interesting observation that we saw was that the current through the LED was nearly the same whether controlled by a switch or the transistor. 
 
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
-
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In summary, we measured the voltage and current using the DMM in four different circuits and we found that a higher current resulted in increased motor speed when the transistor was controlling the motor. We also found that gain decreased as gain decreased as Ib, Ic, and voltage increased. One piece of feedback we have is that the resistance measurements were a bit time-consuming and using a oscilloscope could improve efficiency.
 
